@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: botel-alb
+  description: ALB du restaurant, avec autoscaling et monitoring (Terraform)
+  annotations:
+    github.com/project-slug: fbotel17/insset-m2-aws
+  tags:
+    - terraform
+    - aws
+    - alb
+  links:
+    - url: http://restaurant-alb-public-468086549.us-east-1.elb.amazonaws.com
+      title: Le site
+spec:
+  type: service
+  lifecycle: experimental
+  owner: devops

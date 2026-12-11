@@ -14,4 +14,4 @@ crash.log
 .DS_Store
 ._*
 .pre-commit-config.yaml
-catalog-info.yaml
+infra/terraform-aws-vpc/catalog-info.yaml
