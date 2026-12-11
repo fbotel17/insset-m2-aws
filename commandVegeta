@@ -1,0 +1,1 @@
+echo 'GET http://restaurant-alb-public-468086549.us-east-1.elb.amazonaws.com' | vegeta attack -rate=100/s | vegeta report -every=1

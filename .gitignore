@@ -1,0 +1,17 @@
+# Secrets
+.aws/
+*.pem
+vockey
+
+# Fichiers générés par Terraform (le tfstate décrit toute l'infra)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Inutiles au projet
+*.bak
+.DS_Store
+._*
+.pre-commit-config.yaml
+catalog-info.yaml
